@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atividade - Frameworks para Layout (Bootstrap)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<style>
+    
+    :root {
+      --bs-primary: #ff4db8; 
+      --bs-primary-rgb: 255, 77, 184;
+  
+      --bs-secondary: #ff80d5; 
+      --bs-secondary-rgb: 255, 128, 213;
+  
+      --bs-success: #ff99cc;
+      --bs-info: #ff66cc; 
+      --bs-warning: #ffb3e6;
+      --bs-danger: #ff1a8c;
+      --bs-light: #ffe6f7;
+      --bs-dark: #b30059;
+  
+      --bs-link-color: #ff4db8;
+      --bs-link-hover-color: #e60099;
+  
+      --bs-border-color: #ff99cc;
+      --bs-focus-ring-color: rgba(255, 77, 184, 0.25);
+    }
+  
+    .btn-primary {
+      background-color: var(--bs-primary) !important;
+      border-color: var(--bs-primary) !important;
+    }
+    .btn-primary:hover {
+      background-color: #e60099 !important;
+      border-color: #e60099 !important;
+    }
+  
+    .btn-secondary {
+      background-color: var(--bs-secondary) !important;
+      border-color: var(--bs-secondary) !important;
+    }
+  
+    .alert-primary {
+      background-color: var(--bs-primary);
+      border-color: var(--bs-primary);
+      color: white;
+    }
+  
+    .alert-secondary {
+      background-color: var(--bs-secondary);
+      border-color: var(--bs-secondary);
+      color: white;
+    }
+  
+    .badge.bg-primary {
+      background-color: var(--bs-primary) !important;
+    }
+    .badge.bg-secondary {
+      background-color: var(--bs-secondary) !important;
+    }
+  
+    .progress-bar {
+      background-color: var(--bs-primary) !important;
+    }
+  
+    a {
+      color: var(--bs-link-color);
+    }
+    a:hover {
+      color: var(--bs-link-hover-color);
+    }
+  </style>
+  
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="#">Filmes Barbie</a>
+      <button class="navbar-toggler" type="bnt-primary" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#artigos">Filmes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>  <header class="bg-light text-center py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold"> Mundo Barbie</h1>
+      <p class="lead">Você pode ser tudo que quiser!<br>
+    Atenção!Os filmes contidos aqui são comprados ou alugados.  </p>
+    </div>
+  </header>
+  <main class="container my-5">
+    <section id="artigos" class="row g-4">
+      
+      <article class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+          <img src="https://i.pinimg.com/474x/22/c2/63/22c263e3d22a3bb7b8fd211741997659.jpg" class="card-img-top" alt="filme1">
+          <div class="card-body">
+            <h5 class="card-title">Filme</h5>
+            <p class="card-text">Barbie e o castelo de diamantes</p>
+            <a href="https://youtu.be/mrNr_lGXok4?si=AOXvyndHP5hI-CwY" class="btn-bnt-primary">Assistir agora</a>
+          </div>
+        </div>
+      </article>
+
+  <article class="col-md-6 col-lg-3">
+    <div class="card h-100 shadow-sm">
+      <img src="https://soloinfantil.com/wp-content/uploads/2018/01/filmes-da-barbie-4.jpg" class="card-img-top" alt="filme2">
+      <div class="card-body">
+        <h5 class="card-title">Filme</h5>
+        <p class="card-text">Barbie moda e magia</p>
+        <a href="https://youtu.be/zSIxACj4tAE?si=Gqc6uyVFVsemsOi3" class="btn-bnt-primary">Assistir agora</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="col-md-6 col-lg-3">
+    <div class="card h-100 shadow-sm">
+      <img src="https://media.fstatic.com/_hhYE9Wcy-2MkiJLgYH8p6dhwOw=/210x303/smart/filters:format(webp)/media/movies/covers/2013/07/barbie-e-o-segredo-das-fadas_t34129_1.jpg" class="card-img-top" alt="filme3">
+      <div class="card-body">
+        <h5 class="card-title">Filme</h5>
+        <p class="card-text">Barbie e o segredo das fadas</p>
+        <a href="https://youtu.be/uvq-76lFFn8?si=V8rfH9eIjpu1UvJn" class="btn-bnt-primary">Assistir agora</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="col-md-6 col-lg-3">
+    <div class="card h-100 shadow-sm">
+      <img src="https://play-lh.googleusercontent.com/ZTaZxi6gGp1QRTVi3TMtRpkl704tU3vtd9LMALQMfwZa2VKi0G4Za_XDqjQu48hSNB0W" class="card-img-top" alt="filme4">
+      <div class="card-body">
+        <h5 class="card-title">Filme</h5>
+        <p class="card-text">Barbie e as 12 princesas bailarinas</p>
+        <a href="https://youtu.be/ASoTHwDxeAY?si=pczh0RqCim1RegR5" class="btn-bnt-primary">Assistir agora</a>
+      </div>
+    </div>
+  </article>
+</section>
+
+  </main> <section class="container mb-5">
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner rounded-4">
+        <div class="carousel-item active">
+          <img src="https://iptv4k.com.br/wp-content/uploads/2024/09/Barbie-5-1.png" class="d-block w-100" alt="img barbie">
+        </div>
+        <div class="carousel-item">
+          <img src="https://iptv4k.com.br/wp-content/uploads/2024/09/Barbie-7-1.png" class="d-block w-100" alt="img barbie2">
+        </div>
+        <div class="carousel-item">
+          <img src="https://brandedcontentbrasil.com.br/wp-content/uploads/2024/09/barbie.jpg" class="d-block w-100" alt="img barbie3">
+        </div>
+      </div>
+    </div>
+  </section> <!-- Rodapé --> <footer class="bg-dark text-light text-center py-3">
+    <p class="mb-0">&copy; 2025 - Desenvolvido para atividade de Bootstrap</p>
+  </footer> <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script></body>
+</html>
